@@ -29,33 +29,10 @@ The course had 4 chapters: **Pygame** (setup), **Gameloop**, **Player**, and **A
 ## Requirements
 
 - Python 3.13+
-- [uv](https://docs.astral.sh/uv/) (recommended) or pip
+- [uv](https://docs.astral.sh/uv/)
 - pygame 2.6.1
 
-## Getting Started
 
-Clone the repository:
-
-```bash
-git clone https://github.com/beyuyar/asteroids.git
-cd asteroids
-```
-
-### Using uv (recommended)
-
-```bash
-uv sync
-uv run main.py
-```
-
-### Using pip
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate   # On Windows: .venv\Scripts\activate
-pip install pygame==2.6.1
-python main.py
-```
 
 ## Controls
 
@@ -69,32 +46,6 @@ python main.py
 
 Close the window to quit. The game ends when an asteroid hits your ship.
 
-## Project Structure
-
-```
-.
-├── main.py            # Entry point and game loop
-├── constants.py       # Screen size, speeds, radii, and other settings
-├── circleshape.py     # Base class for all circular game objects
-├── player.py          # Player ship: movement, rotation, shooting
-├── shot.py            # Bullets fired by the player
-├── asteroid.py        # Asteroid behavior and splitting
-├── asteroidfield.py   # Spawns asteroids from the screen edges
-└── logger.py          # Writes game_state.jsonl and game_events.jsonl
-```
-
-## Configuration
-
-Gameplay values live in `constants.py`. Some you can tweak:
-
-| Constant                         | Default | Description                       |
-| -------------------------------- | ------- | --------------------------------- |
-| `SCREEN_WIDTH` / `SCREEN_HEIGHT` | 1280 × 720 | Window size                    |
-| `PLAYER_SPEED`                   | 200     | Ship movement speed               |
-| `PLAYER_TURN_SPEED`              | 300     | Ship rotation speed (degrees/sec) |
-| `PLAYER_SHOOT_SPEED`             | 500     | Bullet speed                      |
-| `PLAYER_SHOOT_COOLDOWN_SECONDS`  | 0.3     | Delay between shots               |
-| `ASTEROID_SPAWN_RATE_SECONDS`    | 0.8     | Time between asteroid spawns      |
 
 ## How It Works
 
@@ -110,4 +61,3 @@ The loop is capped at 60 FPS.
 ## Acknowledgments
 
 - [Boot.dev](https://www.boot.dev/) for the project guide
-- [pygame](https://www.pygame.org/) community
