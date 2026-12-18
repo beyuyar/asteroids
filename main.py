@@ -1,4 +1,3 @@
-#from circleshape import CircleShape
 import sys
 
 import pygame
