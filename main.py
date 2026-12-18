@@ -1,15 +1,16 @@
-import pygame
-from constants import SCREEN_HEIGHT
-from constants import SCREEN_WIDTH
-from logger import log_state
-from player import Player
-from asteroidfield import AsteroidField
-from asteroid import Asteroid
-from logger import log_event
 #from circleshape import CircleShape
 import sys
-from shot import Shot
+
+import pygame
+
 import shot
+from asteroid import Asteroid
+from asteroidfield import AsteroidField
+from constants import SCREEN_HEIGHT, SCREEN_WIDTH
+from logger import log_event, log_state
+from player import Player
+from shot import Shot
+
 
 def main():
     pygame.init()
