@@ -8,13 +8,10 @@ screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
 while True:
     log_state()
     for event in pygame.event.get():
-        pass
-    pygame.Surface.fill(screen, (0,0,0))
-    pygame.display.flip()
-
-    for event in pygame.event.get():
         if event.type == pygame.QUIT:
             return
+    pygame.Surface.fill(screen, (0,0,0))
+    pygame.display.flip()
 def main():
     print(f"Starting Asteroids with pygame version: {pygame.version.ver} \n Screen width: {SCREEN_WIDTH}\n Screen height: {SCREEN_HEIGHT}")
 
