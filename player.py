@@ -1,9 +1,11 @@
-from circleshape import CircleShape
-from constants import PLAYER_RADIUS, PLAYER_SHOOT_SPEED, PLAYER_TURN_SPEED
-from constants import LINE_WIDTH
-from constants import PLAYER_SPEED, PLAYER_SHOOT_COOLDOWN_SECONDS
 import pygame
+
+from circleshape import CircleShape
+from constants import (LINE_WIDTH, PLAYER_RADIUS,
+                       PLAYER_SHOOT_COOLDOWN_SECONDS, PLAYER_SHOOT_SPEED,
+                       PLAYER_SPEED, PLAYER_TURN_SPEED)
 from shot import Shot
+
 
 class Player(CircleShape):
     def __init__(self, x,y):

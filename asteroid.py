@@ -1,9 +1,12 @@
 
-from constants import LINE_WIDTH, ASTEROID_MIN_RADIUS
-from circleshape import CircleShape
-import pygame
-from logger import log_event
 import random
+
+import pygame
+
+from circleshape import CircleShape
+from constants import ASTEROID_MIN_RADIUS, LINE_WIDTH
+from logger import log_event
+
 
 class Asteroid(CircleShape):
     def __init__(self, x: float, y: float, radius: float) -> None:
